@@ -3,7 +3,8 @@
 A responsive educational website built using HTML, CSS and JavaScript.
 
 ## Live Demo
-https://saurya-sagar.github.io/MOOC/
+file:///C:/Users/lvo/OneDrive/Desktop/index.html/Website%20(Mooc)/index.html
+
 
 ## Features
 - Responsive Design
